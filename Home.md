@@ -1,4 +1,5 @@
-# Diego Criado Neumeister: &emsp;&emsp; Grupo 06 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![image](https://github.com/user-attachments/assets/d325e38a-d311-4266-9276-60266252276a)
+# Diego Criado Neumeister: &emsp;&emsp; Grupo 06 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+![image](https://github.com/user-attachments/assets/d325e38a-d311-4266-9276-60266252276a)
 
 
 > Correo UMA: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; _diegocriado223@uma.es_
