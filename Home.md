@@ -1,6 +1,5 @@
-# Diego Criado Neumeister: &emsp;&emsp; Grupo 06 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-
-![image](https://github-production-user-asset-6210df.s3.amazonaws.com/181484485/405277619-d325e38a-d311-4266-9276-60266252276a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20250228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250228T083728Z&X-Amz-Expires=300&X-Amz-Signature=a89cb258a25a0ea7c35a09689535bec78a73aa322dcdbac17ab1052d45753080&X-Amz-SignedHeaders=host)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![image](https://github.com/user-attachments/assets/d325e38a-d311-4266-9276-60266252276a)
+# Diego Criado Neumeister: &emsp;&emsp; Grupo 06 
 
 
 > Correo UMA: &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; _diegocriado223@uma.es_
